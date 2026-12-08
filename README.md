@@ -28,3 +28,5 @@ npm run build    # production build
 ## Not finished / tradeoffs
 - Pixel-level Figma match (fonts, exact spacing, icons) needs the Figma file open; tokens live in `:root` in `styles.css`.
 - Checkout is a placeholder message. No backend.
+# ecomexperts-bundle-builder
+React Bundle Builder Assignment
