@@ -1,0 +1,168 @@
+{
+  "steps": [
+    {
+      "id": "cameras",
+      "title": "Choose your cameras",
+      "next": "Choose your plan",
+      "reviewGroup": "Cameras",
+      "products": [
+        {
+          "id": "cam-v4",
+          "title": "Wyze Cam v4",
+          "badge": "Save 22%",
+          "description": "The cheapest 2K camera with color night vision.",
+          "price": 27.99,
+          "compareAt": 31.99,
+          "image": "art:camv4",
+          "variants": [
+            {
+              "id": "white",
+              "label": "White",
+              "swatch": "#ffffff"
+            },
+            {
+              "id": "black",
+              "label": "Black",
+              "swatch": "#222222"
+            }
+          ]
+        },
+        {
+          "id": "cam-pan-v3",
+          "title": "Wyze Cam Pan v3",
+          "badge": "Save 15%",
+          "description": "Pan and tilt 360\u00b0 with 1080p and spotlight.",
+          "price": 24.95,
+          "compareAt": 29.99,
+          "image": "art:pan",
+          "variants": [
+            {
+              "id": "white",
+              "label": "White",
+              "swatch": "#ffffff"
+            },
+            {
+              "id": "black",
+              "label": "Black",
+              "swatch": "#222222"
+            }
+          ]
+        },
+        {
+          "id": "cam-floodlight",
+          "title": "Wyze Cam Floodlight v2",
+          "badge": "Save 10%",
+          "description": "2600-lumen floodlight with 1080p camera.",
+          "price": 69.98,
+          "compareAt": 79.98,
+          "image": "art:flood",
+          "variants": []
+        },
+        {
+          "id": "doorbell",
+          "title": "Wyze Duo Cam Doorbell",
+          "badge": null,
+          "description": "Two cameras, head-to-toe doorbell view.",
+          "price": 89.98,
+          "compareAt": 109.98,
+          "image": "art:doorbell",
+          "variants": []
+        },
+        {
+          "id": "battery-pro",
+          "title": "Wyze Battery Cam Pro",
+          "badge": null,
+          "description": "Protect any place. Spot everything in 2K with a color spotlight.",
+          "price": 79.98,
+          "compareAt": 99.98,
+          "image": "art:battery",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "Choose your plan",
+      "next": "Choose your sensors",
+      "reviewGroup": "Plan",
+      "products": [
+        {
+          "id": "cam-unlimited",
+          "title": "Cam Unlimited",
+          "badge": "Best value",
+          "description": "Unlimited cloud recordings and smart detection.",
+          "price": 59.99,
+          "compareAt": 77.99,
+          "image": "art:plan",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "sensors",
+      "title": "Choose your sensors",
+      "next": "Add extra protection",
+      "reviewGroup": "Sensors",
+      "products": [
+        {
+          "id": "motion-sensor",
+          "title": "Wyze Sense Motion Sensor",
+          "badge": null,
+          "description": "Detects movement in rooms and hallways.",
+          "price": 19.99,
+          "compareAt": 22.99,
+          "image": "art:motion",
+          "variants": []
+        },
+        {
+          "id": "sense-hub",
+          "title": "Wyze Sense Hub (Required)",
+          "badge": null,
+          "description": "Connects all of your Sense sensors.",
+          "price": 14.99,
+          "compareAt": 17.99,
+          "image": "art:hub",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "title": "Add extra protection",
+      "next": null,
+      "reviewGroup": "Accessories",
+      "products": [
+        {
+          "id": "microsd",
+          "title": "Wyze MicroSD Card (256GB)",
+          "badge": null,
+          "description": "Local storage for continuous recording.",
+          "price": 19.99,
+          "compareAt": 24.99,
+          "image": "art:sd",
+          "variants": []
+        }
+      ]
+    }
+  ],
+  "seed": {
+    "qty": {
+      "cam-v4:white": 1,
+      "cam-pan-v3:white": 1,
+      "motion-sensor:default": 2,
+      "sense-hub:default": 1,
+      "microsd:default": 1,
+      "cam-unlimited:default": 1
+    },
+    "active": {
+      "cam-v4": "white",
+      "cam-pan-v3": "white"
+    }
+  },
+  "reviewGroupOrder": [
+    "Cameras",
+    "Sensors",
+    "Accessories",
+    "Plan"
+  ]
+}
